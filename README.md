@@ -53,6 +53,14 @@ idf.py -p COMx flash monitor
 ```
 
 ---
+## Danksagung & Vorarbeiten (Credits)
+
+Dieses Projekt wäre ohne die hervorragende Open-Source-Vorarbeit der Community nicht möglich gewesen. Ein besonderer Dank gilt:
+
+* **[Havanti (`esphome-truma`)](https://github.com)** sowie allen dort beteiligten Mitwirkenden und Entwicklern (u. a. aus dem *WomoLIN / muccc*-Umfeld) für die Analyse, Dokumentation und Referenz-Implementierung des Truma iNet / LIN-Bus-Protokolls.
+* Der **Espressif ESP-IDF & LVGL Community** für die stabilen Treiber- und Grafik-Bibliotheken auf dem ESP32-P4 / C6.
+
+---
 
 ## Lizenz & Hinweis
 Entwickelt von **ikarus-1 (P. Reinhardt)**. Nachbau und Anpassung für eigene Wohnmobil-Projekte ausdrücklich willkommen – der Einsatz an 12V-/230V-Bordnetzen sowie an Heizungs- und Gasanlagen erfolgt auf eigene Verantwortung.
