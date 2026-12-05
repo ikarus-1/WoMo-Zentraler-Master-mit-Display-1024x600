@@ -1,0 +1,19 @@
+{
+    "idf.currentSetup": "C:/Espressif/frameworks/esp-idf-v5.5.6/",
+    "idf.port": "COM4",
+    "idf.openOcdConfigs": [
+        "board/esp32p4-builtin.cfg"
+    ],
+    "idf.customExtraVars": {
+        "IDF_TARGET": "esp32p4",
+        "OPENOCD_USB_ADAPTER_LOCATION": "1-5"
+    },
+    "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=c:\\esp-projekte\\WoMo_Display_1024x600\\build"
+    ],
+    "idf.flashType": "UART",
+    "cmake.sourceDirectory": "C:/esp-projekte/WoMo_Display_1024x600/main"
+}

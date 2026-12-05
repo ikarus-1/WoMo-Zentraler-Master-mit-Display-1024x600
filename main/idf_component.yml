@@ -1,0 +1,15 @@
+dependencies:
+  joltwallet/littlefs: "==1.14.8"
+  espressif/mdns: "^1.4.0"
+  lvgl/lvgl:
+    version: "9.5.0"
+    public: true
+  espressif/esp_lcd_jd9165: "*"
+  espressif/esp_wifi_remote:
+    version: ">=0.13.0,<0.15.0"
+    rules:
+      - if: "target == esp32p4"
+  espressif/esp_hosted:
+    version: ">=2.6.0,<2.10.0"
+    rules:
+      - if: "target == esp32p4"
